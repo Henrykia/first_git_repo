@@ -1,2 +1,1 @@
-print("Welcome to my first_git_repo.")
-print("I support what you want to do. Enjoy it.")
+
