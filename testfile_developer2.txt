@@ -1,0 +1,5 @@
+developer2 feature
+
+a = int( insert("입력 숫자:") )
+b = a + 5
+print (b)
